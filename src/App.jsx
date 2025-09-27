@@ -24,6 +24,13 @@ function App() {
     showTransition,
   } = useTransitionGifs();
 
+  const handleTrackChange = () => {
+    handleGifTransition();
+    selectRandomGif();
+    selectRandomSongs();
+    selectRandomTransitionGifs();
+  };
+
   return (
     <div className="App">
       <div className="gif-container">
@@ -43,12 +50,7 @@ function App() {
         <div className="button">
           <button
             className="change-gif-btn previous-btn"
-            onClick={() => {
-              handleGifTransition();
-              selectRandomGif();
-              selectRandomSongs();
-              selectRandomTransitionGifs();
-            }}
+            onClick={handleTrackChange}
           >
             <img className="img-btn" src={previousIcon} alt="Previous" />
           </button>
@@ -79,12 +81,7 @@ function App() {
           )}
           <button
             className="change-gif-btn next-btn"
-            onClick={() => {
-              handleGifTransition();
-              selectRandomGif();
-              selectRandomSongs();
-              selectRandomTransitionGifs();
-            }}
+            onClick={handleTrackChange}
           >
             <img className="img-btn" src={nextIcon} alt="Next" />
           </button>
