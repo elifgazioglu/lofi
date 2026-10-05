@@ -10,6 +10,8 @@ import useVolume from "./hooks/useVolume";
 import useGifs from "./hooks/useGifs";
 import useTransitionGifs from "./hooks/useTransitionGifs";
 import Music from "./Music";
+import Timer from "./Timer";
+import "./Timer.css";
 
 function App() {
   const [isPlaying, setIsPlaying] = useState(false);
@@ -30,8 +32,9 @@ function App() {
         <img
           className={`transition-gif ${showTransition ? "show" : ""}`}
           src={currentTransitionGif}
+          alt=""
         />
-        {currentGifIndex !== null && <img className="gifs" src={currentGif} />}
+        {currentGifIndex !== null && <img className="gifs" src={currentGif} alt="" />}
       </div>
       <div className="crt-lines"></div>
       <div className="vignette"></div>
@@ -40,6 +43,7 @@ function App() {
         <div className="text">
           <span>{currentQuote}</span>
         </div>
+        <Timer />
         <div className="button">
           <button
             className="change-gif-btn previous-btn"

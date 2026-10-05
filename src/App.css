@@ -4,7 +4,7 @@
 .App {
   display: flex;
   flex-direction: column;
-  justify-content: end;
+  justify-content: flex-end;
   align-items: center;
   height: 100vh;
 }
@@ -142,6 +142,6 @@ button, select, .pointer {
   height: 100%;
   top: 0;
   left: 0;
-  z-index: 1;
+  z-index: -1;
   transition: 1s;
 }
